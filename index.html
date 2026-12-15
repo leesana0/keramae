@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Керамэ</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="shortcut icon" href="assets/images/logo/favicon.svg" type="image/x-icon">
+</head>
+
+<body>
+  <!-- header start -->
+  <header class="header">
+    <div class="header-content container">
+      <img class="header-logo" src="assets/images/logo/logo.svg" alt="Логотип Керамэ">
+      <nav class="header-nav">
+        <a class="header-nav-item" href="#about">О нас</a>
+        <a class="header-nav-item" href="#catalog">Каталог</a>
+        <a class="header-nav-item" href="#promo">Акции</a>
+        <a class="header-nav-item" href="#news">Новости</a>
+        <a class="header-nav-item" href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-contacts">
+        <a class="header-contacts-phone" href="tel:+79976573280">+7 (997)657-32-80</a>
+        <a class="header-contacts-button" href="#form">Заказать звонок</a>
+      </div>
+    </div>
+  </header>
+  <!-- header end -->
+
+  <main>
+    <!-- hero start -->
+    <section class="hero">
+      <div class="hero-content container">
+        <div class="hero-text">
+          <div class="hero-headline-descript">
+            <h1 class="hero-headline">
+              Лепим с любовью
+            </h1>
+            <p class="hero-description">
+              Посуда ручной работы и мастер-классы,
+              после которых вы унесёте домой свою
+              первую чашу.
+            </p>
+          </div>
+          <a class="hero-button" href="#form">Записаться на лепку</a>
+        </div>
+        <div class="hero-image">
+          <img class="hero-image-big" src="assets/images/hero/hero_big.png" alt="Фото лепки">
+          <img class="hero-image-small" src="assets/images/hero/hero_small.png" alt="Фото лепки">
+        </div>
+      </div>
+    </section>
+    <!-- hero end -->
+
+    <!-- about start -->
+    <section class="about">
+      <div class="about-content container">
+        <img class="about-image" src="assets/images/about/about.png" alt="Фото лепки">
+        <div class="about-text">
+          <h2 class="block-headline">О мастерской</h2>
+          <p class="about-description">Керамэ — небольшая мастерская, где каждая вещь делается
+            вручную из натуральной глины и покрывается безопасной
+            глазурью.<br>
+            Мы работаем с 2018 года, делаем посуду и декор на заказ и
+            проводим мастер-классы для начинающих.</p>
+        </div>
+      </div>
+    </section>
+    <!-- about end -->
+
+    <!-- advantages start -->
+    <section class="advantages" id="about">
+      <div class="advantages-content container">
+        <div class="headline-block advantages-text">
+          <h2 class="block-headline">Почему выбирают нас</h2>
+          <p class="block-description">Три причины заказать посуду именно у нас</p>
+        </div>
+        <div class="advantages-block">
+          <div class="advantages-card">
+            <img class="advantages-card-icon" src="assets/images/advantages/advantage1.svg" alt="Иконка преимущества">
+            <div class="advantages-card-text">
+              <h3 class="advantages-card-headline">
+                Ручная работа
+              </h3>
+              <p class="advantages-card-description">
+                Каждое изделие лепит один мастер
+              </p>
+            </div>
+          </div>
+          <div class="advantages-card">
+            <img class="advantages-card-icon" src="assets/images/advantages/advantage2.svg" alt="Иконка преимущества">
+            <div class="advantages-card-text">
+              <h3 class="advantages-card-headline">
+                Сроки от 7 дней
+              </h3>
+              <p class="advantages-card-description">
+                Называем срок сразу и выполняем его
+              </p>
+            </div>
+          </div>
+          <div class="advantages-card">
+            <img class="advantages-card-icon" src="assets/images/advantages/advantage3.svg" alt="Иконка преимущества">
+            <div class="advantages-card-text">
+              <h3 class="advantages-card-headline">
+                Безопасная глазурь
+              </h3>
+              <p class="advantages-card-description">
+                Посуду можно использовать для еды
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- advantages end -->
+
+    <!-- catalog start -->
+    <section class="catalog" id="catalog">
+      <div class="catalog-content container">
+        <div class="headline-block catalog-text">
+          <h2 class="block-headline">Каталог</h2>
+          <p class="block-description">Выберите категорию и оформите заказ</p>
+        </div>
+        <input class="catalog-radio" name="filter" type="radio" id="catalog-filter-all" checked>
+        <input class="catalog-radio" name="filter" type="radio" id="catalog-filter-dishes">
+        <input class="catalog-radio" name="filter" type="radio" id="catalog-filter-vases">
+        <input class="catalog-radio" name="filter" type="radio" id="catalog-filter-decor">
+        <div class="catalog-filter">
+          <label class="catalog-filter-item" for="catalog-filter-all">Все</label>
+          <label class="catalog-filter-item" for="catalog-filter-dishes">Посуда</label>
+          <label class="catalog-filter-item" for="catalog-filter-vases">Вазы</label>
+          <label class="catalog-filter-item" for="catalog-filter-decor">Декор</label>
+        </div>
+        <div class="catalog-block">
+          <div class="catalog-card dishes">
+            <img class="catalog-card-image" src="assets/images/catalog/catalog1.png" alt="Фото лепки">
+            <div class="catalog-card-info">
+              <div class="catalog-card-text">
+                <h3 class="catalog-card-headline">Чаша «Песок»</h3>
+                <p class="catalog-card-price">2 400 ₽</p>
+              </div>
+              <a class="catalog-card-button" href="#form">Заказать</a>
+            </div>
+          </div>
+          <div class="catalog-card vases">
+            <img class="catalog-card-image" src="assets/images/catalog/catalog2.png" alt="Фото лепки">
+            <div class="catalog-card-info">
+              <div class="catalog-card-text">
+                <h3 class="catalog-card-headline">Ваза «Амфора»</h3>
+                <p class="catalog-card-price">5 800 ₽</p>
+              </div>
+              <a class="catalog-card-button" href="#form">Заказать</a>
+            </div>
+          </div>
+          <div class="catalog-card dishes">
+            <img class="catalog-card-image" src="assets/images/catalog/catalog3.png" alt="Фото лепки">
+            <div class="catalog-card-info">
+              <div class="catalog-card-text">
+                <h3 class="catalog-card-headline">Набор из 4 чашек</h3>
+                <p class="catalog-card-price">3 900 ₽</p>
+              </div>
+              <a class="catalog-card-button" href="#form">Заказать</a>
+            </div>
+          </div>
+          <div class="catalog-card decor">
+            <img class="catalog-card-image" src="assets/images/catalog/catalog4.png" alt="Фото лепки">
+            <div class="catalog-card-info">
+              <div class="catalog-card-text">
+                <h3 class="catalog-card-headline">Кашпо «Терра»</h3>
+                <p class="catalog-card-price">2 900 ₽</p>
+              </div>
+              <a class="catalog-card-button" href="#form">Заказать</a>
+            </div>
+          </div>
+          <div class="catalog-card dishes">
+            <img class="catalog-card-image" src="assets/images/catalog/catalog5.png" alt="Фото лепки">
+            <div class="catalog-card-info">
+              <div class="catalog-card-text">
+                <h3 class="catalog-card-headline">Тарелка «Олива»</h3>
+                <p class="catalog-card-price">1 800 ₽</p>
+              </div>
+              <a class="catalog-card-button" href="#form">Заказать</a>
+            </div>
+          </div>
+          <div class="catalog-card decor">
+            <img class="catalog-card-image" src="assets/images/catalog/catalog6.png" alt="Фото лепки">
+            <div class="catalog-card-info">
+              <div class="catalog-card-text">
+                <h3 class="catalog-card-headline">Подсвечник «Огонек»</h3>
+                <p class="catalog-card-price">1 600 ₽</p>
+              </div>
+              <a class="catalog-card-button" href="#form">Заказать</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- catalog end -->
+
+    <!-- masterclasses start -->
+    <section class="masterclasses" id="masterclasses">
+      <div class="masterclasses-content container">
+        <div class="headline-block masterclasses-text">
+          <h2 class="block-headline">Мастер-классы</h2>
+          <p class="block-description">Никакого опыта не нужно: мастер покажет всё с нуля</p>
+        </div>
+        <div class="masterclasses-block">
+          <div class="masterclasses-card">
+            <img class="masterclasses-card-image" src="assets/images/masterclasses/masterclass1.png"
+              alt="Фото с мастер-класса">
+            <div class="masterclasses-card-info">
+              <div class="masterclasses-card-text">
+                <h3 class="masterclasses-card-headline">Индивидуальный</h3>
+                <p class="masterclasses-card-time">2 часа · 1 человек</p>
+                <ul class="masterclasses-card-list">
+                  <li class="masterclasses-card-list-element">Работа на гончарном круге</li>
+                  <li class="masterclasses-card-list-element">Мастер рядом всё занятие</li>
+                  <li class="masterclasses-card-list-element">Готовое изделие через 2 недели</li>
+                </ul>
+              </div>
+              <p class="masterclasses-card-price">3 500 ₽</p>
+              <a class="masterclasses-card-button" href="#form">Записаться</a>
+            </div>
+          </div>
+          <div class="masterclasses-card">
+            <img class="masterclasses-card-image" src="assets/images/masterclasses/masterclass2.png"
+              alt="Фото с мастер-класса">
+            <div class="masterclasses-card-info">
+              <div class="masterclasses-card-text">
+                <h3 class="masterclasses-card-headline">Для двоих</h3>
+                <p class="masterclasses-card-time">2,5 часа · 2 человека</p>
+                <ul class="masterclasses-card-list">
+                  <li class="masterclasses-card-list-element">Свидание или подарок</li>
+                  <li class="masterclasses-card-list-element">Две чаши на память</li>
+                  <li class="masterclasses-card-list-element">Чай и угощение включены</li>
+                </ul>
+              </div>
+              <p class="masterclasses-card-price">6 000 ₽</p>
+              <a class="masterclasses-card-button" href="#form">Записаться</a>
+            </div>
+          </div>
+          <div class="masterclasses-card">
+            <img class="masterclasses-card-image" src="assets/images/masterclasses/masterclass3.png"
+              alt="Фото с мастер-класса">
+            <div class="masterclasses-card-info">
+              <div class="masterclasses-card-text">
+                <h3 class="masterclasses-card-headline">Групповой</h3>
+                <p class="masterclasses-card-time">3 часа · до 6 человек</p>
+                <ul class="masterclasses-card-list">
+                  <li class="masterclasses-card-list-element">Для друзей и коллег</li>
+                  <li class="masterclasses-card-list-element">Лепка и роспись</li>
+                  <li class="masterclasses-card-list-element">Праздник под ключ</li>
+                </ul>
+              </div>
+              <p class="masterclasses-card-price">2 200 ₽ / чел</p>
+              <a class="masterclasses-card-button" href="#form">Записаться</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- masterclasses end -->
+
+    <!-- promo start -->
+    <section class="promo" id="promo">
+      <div class="promo-content container">
+        <div class="headline-block promo-text">
+          <h2 class="block-headline">Акции</h2>
+          <p class="block-description">Выгодные условия для новых клиентов</p>
+        </div>
+        <div class="promo-block">
+          <div class="promo-card promo-card-first">
+            <img class="promo-card-image" src="assets/images/promo/promo1.png" alt="Фото лепки">
+            <div class="promo-card-info">
+              <p class="promo-card-discount">−10%</p>
+              <h3 class="promo-card-headline">На первый заказ</h3>
+              <p class="promo-card-description">Для новых клиентов при заказе от 3 000 ₽</p>
+            </div>
+          </div>
+          <div class="promo-card promo-card-second">
+            <img class="promo-card-image" src="assets/images/promo/promo2.png" alt="Фото лепки">
+            <div class="promo-card-info">
+              <p class="promo-card-discount">−15%</p>
+              <h3 class="promo-card-headline">В день рождения</h3>
+              <p class="promo-card-description">Скидка действует 7 дней до и после даты</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- promo end -->
+
+    <!-- masters start -->
+    <section class="masters">
+      <div class="masters-content container">
+        <div class="headline-block masters-text">
+          <h2 class="block-headline">Наши мастера</h2>
+          <p class="block-description">Люди, которые лепят каждую вещь</p>
+        </div>
+        <div class="masters-block">
+          <div class="masters-card">
+            <img class="masters-card-image" src="assets/images/masters/master1.png" alt="Фото мастера">
+            <div class="masters-card-info">
+              <h3 class="masters-card-name">Анастасия</h3>
+              <p class="masters-card-position">Основатель, мастер крупных форм</p>
+            </div>
+          </div>
+          <div class="masters-card">
+            <img class="masters-card-image" src="assets/images/masters/master2.png" alt="Фото мастера">
+            <div class="masters-card-info">
+              <h3 class="masters-card-name">Игорь</h3>
+              <p class="masters-card-position">Мастер-наставник</p>
+            </div>
+          </div>
+          <div class="masters-card">
+            <img class="masters-card-image" src="assets/images/masters/master3.png" alt="Фото мастера">
+            <div class="masters-card-info">
+              <h3 class="masters-card-name">Алина</h3>
+              <p class="masters-card-position">Мастер по посуде</p>
+            </div>
+          </div>
+          <div class="masters-card">
+            <img class="masters-card-image" src="assets/images/masters/master4.png" alt="Фото мастера">
+            <div class="masters-card-info">
+              <h3 class="masters-card-name">Олег</h3>
+              <p class="masters-card-position">Мастер по росписи и глазури</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- masters end -->
+
+    <!-- reviews start -->
+    <section class="reviews">
+      <div class="reviews-content container">
+        <div class="headline-block reviews-text">
+          <h2 class="block-headline">Отзывы</h2>
+          <p class="block-description">Что говорят наши клиенты</p>
+        </div>
+        <div class="reviews-slider">
+          <input class="reviews-radio" type="radio" name="reviews-slider-radio" id="reviews-slide-left" checked>
+          <input class="reviews-radio" type="radio" name="reviews-slider-radio" id="reviews-slide-right">
+          <div class="reviews-window">
+            <div class="reviews-block">
+              <div class="reviews-page">
+                <div class="reviews-card">
+                  <div class="reviews-card-user">
+                    <img class="reviews-card-user-image" src="assets/images/reviews/review1.webp"
+                      alt="Аватар пользователя">
+                    <p class="reviews-card-user-name">Анна</p>
+                  </div>
+                  <p class="reviews-card-raiting">★★★★★</p>
+                  <p class="reviews-card-description">Заказала набор чашек для семьи.
+                    Лёгкие, тёплые, и каждая немного
+                    разная.</p>
+                </div>
+                <div class="reviews-card">
+                  <div class="reviews-card-user">
+                    <img class="reviews-card-user-image" src="assets/images/reviews/review2.webp"
+                      alt="Аватар пользователя">
+                    <p class="reviews-card-user-name">Олег</p>
+                  </div>
+                  <p class="reviews-card-raiting">★★★★★</p>
+                  <p class="reviews-card-description">Ходили на мастер-класс вдвоём.
+                    Мастер всё показал, и мы ушли со
+                    своими чашами.</p>
+                </div>
+                <div class="reviews-card">
+                  <div class="reviews-card-user">
+                    <img class="reviews-card-user-image" src="assets/images/reviews/review3.webp"
+                      alt="Аватар пользователя">
+                    <p class="reviews-card-user-name">Елена</p>
+                  </div>
+                  <p class="reviews-card-raiting">★★★★★</p>
+                  <p class="reviews-card-description">Ваза пришла бережно упакованной,
+                    а цвет глазури один в один как на
+                    фото.</p>
+                </div>
+              </div>
+              <div class="reviews-page">
+                <div class="reviews-card">
+                  <div class="reviews-card-user">
+                    <img class="reviews-card-user-image" src="assets/images/reviews/review4.webp"
+                      alt="Аватар пользователя">
+                    <p class="reviews-card-user-name">Мария</p>
+                  </div>
+                  <p class="reviews-card-raiting">★★★★★</p>
+                  <p class="reviews-card-description">Брала кашпо в подарок маме.
+                    Упаковка аккуратная, а мама
+                    в полном восторге.</p>
+                </div>
+                <div class="reviews-card">
+                  <div class="reviews-card-user">
+                    <img class="reviews-card-user-image" src="assets/images/reviews/review5.webp"
+                      alt="Аватар пользователя">
+                    <p class="reviews-card-user-name">Дмитрий</p>
+                  </div>
+                  <p class="reviews-card-raiting">★★★★★</p>
+                  <p class="reviews-card-description">Заказал тарелки для кафе.
+                    Мастера учли все пожелания
+                    и сделали раньше срока.</p>
+                </div>
+                <div class="reviews-card">
+                  <div class="reviews-card-user">
+                    <img class="reviews-card-user-image" src="assets/images/reviews/review6.webp"
+                      alt="Аватар пользователя">
+                    <p class="reviews-card-user-name">Ольга</p>
+                  </div>
+                  <p class="reviews-card-raiting">★★★★★</p>
+                  <p class="reviews-card-description">Ходила с подругами на лепку.
+                    Было уютно, а чашка вышла
+                    лучше, чем я ожидала.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reviews-switch">
+            <label class="reviews-arrow reviews-arrow-left" for="reviews-slide-left">←</label>
+            <label class="reviews-arrow reviews-arrow-right" for="reviews-slide-right">→</label>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!-- reviews end -->
+
+    <!-- partners start -->
+    <section class="partners">
+      <div class="partners-content container">
+        <div class="headline-block partners-text">
+          <h2 class="block-headline">Партнёры</h2>
+          <p class="block-description">Нам доверяют кафе, студии и магазины</p>
+        </div>
+        <div class="partners-block">
+          <div class="partners-item">
+            <img class="partners-item-image" src="assets/images/partners/partner1.svg" alt="Логотип партнёра">
+          </div>
+          <div class="partners-item">
+            <img class="partners-item-image" src="assets/images/partners/partner2.svg" alt="Логотип партнёра">
+          </div>
+          <div class="partners-item">
+            <img class="partners-item-image" src="assets/images/partners/partner3.svg" alt="Логотип партнёра">
+          </div>
+          <div class="partners-item">
+            <img class="partners-item-image" src="assets/images/partners/partner4.svg" alt="Логотип партнёра">
+          </div>
+          <div class="partners-item">
+            <img class="partners-item-image" src="assets/images/partners/partner5.svg" alt="Логотип партнёра">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- partners end -->
+
+    <!-- news start -->
+    <section class="news" id="news">
+      <div class="news-content container">
+        <div class="headline-block news-text">
+          <h2 class="block-headline">Новости</h2>
+          <p class="block-description">Что происходит в мастерской</p>
+        </div>
+        <div class="news-block">
+          <div class="news-card">
+            <img class="news-card-image" src="assets/images/news/news1.png" alt="Новая коллекция керамики">
+            <div class="news-card-info">
+              <p class="news-card-date">3 декабря</p>
+              <h3 class="news-card-headline">Новая коллекция «Песок и охра»</h3>
+              <p class="news-card-description">Восемь предметов в тёплых оттенках для зимнего стола.</p>
+              <a class="news-card-button" href="#news">Читать далее</a>
+            </div>
+          </div>
+          <div class="news-card">
+            <img class="news-card-image" src="assets/images/news/news2.png" alt="Мастер-класс в мастерской">
+            <div class="news-card-info">
+              <p class="news-card-date">28 ноября</p>
+              <h3 class="news-card-headline">Открыли запись на мастер-классы</h3>
+              <p class="news-card-description">Группы по 6 человек, занятия по выходным.</p>
+              <a class="news-card-button" href="#news">Читать далее</a>
+            </div>
+          </div>
+          <div class="news-card">
+            <img class="news-card-image" src="assets/images/news/news3.png" alt="Ярмарка ремёсел">
+            <div class="news-card-info">
+              <p class="news-card-date">20 ноября</p>
+              <h3 class="news-card-headline">Ярмарка ремёсел</h3>
+              <p class="news-card-description">Ждём вас на нашем стенде в эти выходные.</p>
+              <a class="news-card-button" href="#news">Читать далее</a>
+            </div>
+          </div>
+          <div class="news-card">
+            <img class="news-card-image" src="assets/images/news/news4.png" alt="Новая печь для обжига">
+            <div class="news-card-info">
+              <p class="news-card-date">12 ноября</p>
+              <h3 class="news-card-headline">Новая печь для обжига</h3>
+              <p class="news-card-description">Теперь выполняем крупные заказы быстрее.</p>
+              <a class="news-card-button" href="#news">Читать далее</a>
+            </div>
+          </div>
+          <div class="news-card">
+            <img class="news-card-image" src="assets/images/news/news5.png" alt="Подарочные сертификаты">
+            <div class="news-card-info">
+              <p class="news-card-date">5 ноября</p>
+              <h3 class="news-card-headline">Подарочные сертификаты</h3>
+              <p class="news-card-description">На посуду и мастер-классы, номинал любой.</p>
+              <a class="news-card-button" href="#news">Читать далее</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- news end -->
+
+    <!-- faq start -->
+    <section class="faq">
+      <div class="faq-content container">
+        <div class="headline-block faq-text">
+          <h2 class="block-headline">Вопросы и ответы</h2>
+          <p class="block-description">Коротко о главном</p>
+        </div>
+        <div class="faq-block">
+          <details class="faq-item" open>
+            <summary class="faq-item-question">Сколько делается заказ?</summary>
+            <p class="faq-item-answer">Срок изготовления зависит от изделия и объёма заказа. Обычно он составляет
+              от 7 дней. Точный срок мы согласуем с вами заранее.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item-question">Можно ли мыть посуду в посудомойке?</summary>
+            <p class="faq-item-answer">Да, изделия покрываются безопасной глазурью и подходят для повседневного
+              использования. Рекомендации по уходу подскажем при заказе.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item-question">Можно ли заказать свой дизайн?</summary>
+            <p class="faq-item-answer">Да, мы можем изготовить изделие по вашим пожеланиям. Обсудим форму, размер,
+              цвет и детали будущей работы.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item-question">Как оплатить заказ?</summary>
+            <p class="faq-item-answer">Способ и порядок оплаты согласуем при оформлении заказа. Оставьте заявку, и
+              мастерская свяжется с вами.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item-question">Есть ли доставка?</summary>
+            <p class="faq-item-answer">Да, возможность и стоимость доставки зависят от адреса и размера заказа.
+              Уточните детали у нашего менеджера.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <!-- faq end -->
+
+    <!-- form start -->
+    <section class="form" id="form">
+      <div class="form-content container">
+        <div class="form-text">
+          <h2 class="block-headline">Закажите звонок</h2>
+          <p class="form-description">Оставьте заявку, и мы перезвоним в течение часа: расскажем о заказе и запишем на
+            мастер-класс.</p>
+        </div>
+        <form class="callback-form">
+          <div class="callback-form-item">
+            <label class="callback-form-label">Ваше имя</label>
+            <input class="callback-form-input" type="text" placeholder="Анна" required>
+          </div>
+          <div class="callback-form-item">
+            <label class="callback-form-label">Телефон</label>
+            <input class="callback-form-input" type="tel" placeholder="+7 (900) 000-00-00" required>
+          </div>
+          <div class="callback-form-item">
+            <label class="callback-form-label">Что хотите заказать?</label>
+            <textarea class="callback-form-textarea" placeholder="Расскажите коротко о вашей задаче"
+              required></textarea>
+          </div>
+          <div class="callback-form-agreement">
+            <input class="callback-form-checkbox" type="checkbox" required>
+            <span class="callback-form-agreement-description">Согласен(на) на <a class="callback-form-agreement-link"
+                href="assets/documents/Personal_data.pdf" target="_blank">обработку персональных данных</a></span>
+          </div>
+          <button class="callback-form-button" type="submit">Заказать звонок</button>
+        </form>
+      </div>
+    </section>
+    <!-- form end -->
+
+    <!-- contacts start -->
+    <section class="contacts" id="contacts">
+      <div class="contacts-content container">
+        <!-- <div class="contacts-info">
+          <div class="headline-block contacts-text">
+            <h2 class="block-headline">Контакты</h2>
+          </div>
+          <div class="contacts-list">
+            <p class="contacts-item"><span class="contacts-item-label">Адрес</span>г. Москва, ул. Кремлевская, 14</p>
+            <a class="contacts-item" href="tel:+79976573280"><span class="contacts-item-label">Телефон</span>+7
+              (997)657-32-80</a>
+            <a class="contacts-item" href="mailto:keramae_kzn@mail.ru"><span
+                class="contacts-item-label">Почта</span>keramae_kzn@mail.ru</a>
+            <p class="contacts-item"><span class="contacts-item-label">Режим работы</span>Ежедневно, 10:00–20:00</p>
+          </div>
+        </div>
+        <img class="contacts-map" src="assets/images/contacts/map.png" alt="Карта проезда к мастерской Керамэ"> -->
+        <div class="contacts-text">
+          <h2 class="block-headline">Контакты</h2>
+          <a href="https://yandex.ru/maps/-/CXXBnV2f" target="_blank" class="contacts-item">
+            <svg class="contacts-item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <p class="contacts-item-name">г. Москва, ул. Кремлевская, 14</p>
+          </a>
+          <a class="contacts-item" href="tel:+79976573280">
+            <svg class="contacts-item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+            </svg>
+            <p class="contacts-item-name">+7 (997) 657-32-80</p>
+          </a>
+          <a class="contacts-item" href="mailto:keramae_kzn@mail.ru">
+            <svg class="contacts-item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+            <p class="contacts-item-name">keramae_kzn@mail.ru</p>
+          </a>
+          <div class="contacts-item">
+            <svg class="contacts-item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            <p class="contacts-item-name">Ежедневно, 10:00–20:00</p>
+          </div>
+        </div>
+        <a class="contacts-map" href="#contacts">
+          <img class="contacts-map-image" src="assets/images/contacts/map.png" alt="Карта">
+        </a>
+
+      </div>
+    </section>
+    <!-- contacts end -->
+  </main>
+
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="footer-content container">
+      <div class="footer-top">
+        <img class="footer-logo" src="assets/images/logo/logo.svg" alt="Керамэ">
+        <nav class="footer-nav">
+          <a class="footer-nav-item" href="#about">О нас</a>
+          <a class="footer-nav-item" href="#catalog">Каталог</a>
+          <a class="footer-nav-item" href="#masterclasses">Мастер-классы</a>
+          <a class="footer-nav-item" href="#promo">Акции</a>
+          <a class="footer-nav-item" href="#news">Новости</a>
+          <a class="footer-nav-item" href="#contacts">Контакты</a>
+        </nav>
+        <div class="footer-socials">
+          <a class="footer-socials-link" href="https://vk.ru/keramae_kzn" target="_blank">
+            <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.81331 2.23997L2.21331 2.83997L1.83997 3.30664L1.43997 3.98664L1.03997 4.95997L0.813307 5.78664L0.613307 6.89331L0.413307 8.81331L0.359974 10.4933L0.306641 18.1333L0.439974 23.4933L0.666641 25.4666L1.03997 27.04L1.46664 28.04L1.86664 28.7066L2.23997 29.1866L2.81331 29.76L3.35997 30.1866L4.01331 30.56L4.95997 30.96L6.89331 31.3866L8.50664 31.56L10.5333 31.64L18.6666 31.6933L23.4933 31.56L25.44 31.3333L27.0133 30.96L28.04 30.5333L28.6933 30.16L29.1866 29.76L29.76 29.1866L30.1866 28.64L30.5866 27.9333L30.96 27.04L31.3866 25.1066L31.5866 23.1333L31.64 21.4933L31.6933 14.0666L31.56 8.50664L31.3333 6.55997L30.96 4.98664L30.3866 3.69331L29.76 2.81331L29.16 2.21331L28.6933 1.83997L28.0133 1.43997L27.04 1.03997L26.2133 0.813307L25.1066 0.613307L23.16 0.413307L21.4666 0.359974L12.9333 0.306641L8.50664 0.439974L6.53331 0.666641L4.95997 1.03997L3.69331 1.61331L2.81331 2.23997ZM5.61331 9.95997L5.70664 9.86664L8.78664 9.83997L9.09331 9.86664L9.18664 9.95997L9.38664 12.1333L9.58664 13.2133L10.0133 14.6666L10.44 15.64L11.2133 16.8933L11.96 17.7066L12.9333 18.44L13.9066 18.84L14.0666 18.6933L14.04 10.04L14.1333 9.89331L14.2666 9.83997H17.0933L17.3866 9.93331L17.44 10.04V14.8133L17.5333 14.96H17.76L18.6133 14.6666L19.2666 14.2933L19.7066 13.96L20.56 13.1333L20.96 12.6666L21.6133 11.6933L22.0133 10.8933L22.2666 10.1066L22.44 9.89331L22.5333 9.83997L25.64 9.86664L25.7066 10.0666L25.6133 10.5333L25.2133 11.6933L24.8133 12.5333L24.2133 13.5066L23.4666 14.4666L22.0666 15.7866L21.36 16.24L21.3066 16.4133L22.0666 16.84L22.8933 17.4133L23.6666 18.0933L24.64 19.1333L25.2133 19.9066L25.8133 20.9333L26.3866 22.3333L26.4933 22.7066L26.4666 22.8133L26.3333 22.9066H22.96L22.8666 22.8666L22.7333 22.7066L22.44 21.9333L21.9866 21.1333L21.4133 20.36L20.6666 19.6133L19.8933 19.0666L19.2666 18.7333L18.6133 18.4933L17.8133 18.2933H17.5333L17.44 18.44L17.4666 22.6933L17.2666 22.9066L15.3066 22.84L13.9866 22.6133L12.16 22.0133L10.96 21.3866L9.73331 20.5066L8.63997 19.4133L8.01331 18.6133L7.61331 17.9866L6.98664 16.7866L6.38664 15.24L5.98664 13.6666L5.93331 13.1333L5.81331 12.7066L5.66664 11.3066L5.61331 9.95997Z" />
+            </svg>
+          </a>
+          <a class="footer-socials-link" href="https://max.ru/keramae_kzn" target="_blank">
+            <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M16.3456 31.912C13.7569 32.0972 11.1978 31.268 9.20955 29.6C7.59798 31.6811 2.52592 33.3 2.30261 30.5249C2.23997 28.5698 1.91113 26.6324 1.32517 24.7661C0.466435 21.9077 0.0202101 18.9413 0 15.9568C0.00876017 13.838 0.437647 11.7419 1.26184 9.78995C2.08603 7.83798 3.28917 6.06885 4.80161 4.58495C6.31406 3.10104 8.10578 1.93182 10.0731 1.14496C12.0404 0.358093 14.1442 -0.030793 16.2628 0.000805564C18.3528 0.0102968 20.4201 0.434042 22.3452 1.24754C24.2703 2.06103 26.0151 3.24813 27.4785 4.74017C28.9419 6.23221 30.0951 7.9996 30.8712 9.9401C31.6472 11.8806 32.0309 13.9557 32 16.0454C32.0227 20.2238 30.3874 24.2405 27.4528 27.2149C24.5182 30.1893 20.5238 31.8785 16.3456 31.912ZM16.4729 7.87417C12.1806 7.64826 8.83131 10.6382 8.09239 15.3182C7.47999 19.1947 8.56512 23.9171 9.49267 24.1545C9.93048 24.2665 11.0508 23.3565 11.741 22.6632C12.8916 23.4617 14.2335 23.9406 15.6297 24.051C16.6945 24.1109 17.7605 23.9599 18.7668 23.6067C19.773 23.2535 20.6996 22.7051 21.4934 21.9929C22.2871 21.2808 22.9325 20.4188 23.3923 19.4566C23.8521 18.4944 24.1174 17.4509 24.1729 16.3859C24.2284 15.3209 24.073 14.2555 23.7158 13.2507C23.3585 12.2459 22.8063 11.3216 22.0908 10.5307C21.3754 9.73987 20.5109 9.09809 19.5468 8.64221C18.5827 8.18633 17.5381 7.92532 16.4729 7.87417Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2026 «Керамэ». Все права защищены.</p>
+        <p class="footer-developer">Разработчик: Михайлова Елизавета, 325 веб</p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer end -->
+
+  <!-- button to up -->
+  <a class="up-button" href="#">↑</a>
+</body>
+
+</html>
