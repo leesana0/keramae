@@ -1123,49 +1123,6 @@ a {
   gap: 48px;
 }
 
-/* .contacts-info {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-  width: 38%;
-  color: var(--dark);
-}
-
-.contacts-text {
-  align-items: flex-start;
-  text-align: left;
-}
-
-.contacts-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.contacts-item {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  font-size: 18px;
-  transition: 0.3s;
-}
-
-a.contacts-item:hover {
-  color: var(--caramel);
-}
-
-.contacts-item-label {
-  color: var(--caramel);
-  font-size: 16px;
-}
-
-.contacts-map {
-  width: 58%;
-  height: 360px;
-  border-radius: 24px;
-  object-fit: cover;
-} */
-
 .contacts-text {
   display: flex;
   flex-direction: column;
@@ -1258,7 +1215,7 @@ a.contacts-item:hover {
 }
 
 .footer-nav-item:hover {
-  color: var(--caramel);
+  color: var(--sand);
 }
 
 .footer-socials {
@@ -1275,7 +1232,7 @@ a.contacts-item:hover {
 }
 
 .footer-socials-link:hover {
-  fill: var(--caramel);
+  fill: var(--sand);
 }
 
 .footer-bottom {
@@ -1287,26 +1244,7 @@ a.contacts-item:hover {
 
 /* footer end */
 
-.footer-up {
-  position: absolute;
-  right: 0;
-  bottom: 48px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background-color: var(--caramel);
-  color: var(--milky);
-  font-size: 28px;
-  transition: 0.3s;
-}
-
-.footer-up:hover {
-  transform: translateY(-6px);
-}
-
+/* button up */
 .up-button {
   position: fixed;
   right: 32px;
@@ -1322,6 +1260,7 @@ a.contacts-item:hover {
   color: var(--milky);
   font-size: 32px;
   transition: 0.3s;
+  border: 1px solid var(--milky);
 }
 
 .up-button:hover {
