@@ -1216,6 +1216,7 @@ a {
 
 .footer-nav-item:hover {
   color: var(--sand);
+  transform: translateY(-4px);
 }
 
 .footer-socials {
@@ -1233,6 +1234,7 @@ a {
 
 .footer-socials-link:hover {
   fill: var(--sand);
+  transform: translateY(-4px);
 }
 
 .footer-bottom {
